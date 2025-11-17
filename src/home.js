@@ -15,7 +15,7 @@ export function loadHome() {
     content.appendChild(intro);
 
     let text = document.createElement("p");
-    text.textContent = "Ever since her father Bob Salsa died fighting in WW2, the founder's Karen's mission has been to share her farther's taco meat recipe with the whole world. Through her missionary work, Bob's tacos are well known from New York to Tokyo, but their heart stays in Hell, Michigan.";
+    text.textContent = "Ever since her father, Bob Salsa, died fighting in WWII, the founder Karen’s mission has been to share her father’s taco meat recipe with the whole world. Through her missionary work, Bob’s tacos are well known from New York to Tokyo, but their heart remains in Hell, Michigan.";
     content.appendChild(text);
 
     let image = document.createElement("img");
